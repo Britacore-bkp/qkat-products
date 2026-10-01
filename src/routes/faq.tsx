@@ -1,0 +1,4 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { FAQList, InnerHero, PageShell } from "@/components/qkat-site";
+export const Route=createFileRoute("/faq")({head:()=>({meta:[{title:"Seller FAQs | Qkat"},{name:"description",content:"Answers about opening a Qkat Store, product discovery, location, inventory, delivery, payments and seller badges."},{property:"og:title",content:"Seller FAQs | Qkat"},{property:"og:description",content:"Answers for businesses preparing to sell products on Qkat."},{property:"og:type",content:"website"},{name:"twitter:card",content:"summary_large_image"}]}),component:FAQPage});
+function FAQPage(){return <PageShell><InnerHero eyebrow="Seller FAQ" title="Everything you need to know before joining." copy="Clear answers about your storefront, discovery, orders, location and managing your business."/><section className="py-24"><div className="section-shell"><FAQList/></div></section></PageShell>}

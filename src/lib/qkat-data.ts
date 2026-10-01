@@ -1,0 +1,70 @@
+import { BarChart3, Boxes, Building2, CreditCard, MapPin, PackageSearch, Search, ShieldCheck, ShoppingBag, Store, Truck, Users } from "lucide-react";
+
+export const navigation = [
+  { label: "Sell on Qkat", to: "/sell" },
+  { label: "How It Works", to: "/#how-it-works" },
+  { label: "Features", to: "/features" },
+  { label: "Seller Store", to: "/#storefront" },
+  { label: "Pricing", to: "/pricing" },
+  { label: "FAQs", to: "/faq" },
+] as const;
+
+export const benefits = [
+  { title: "Reach nearby customers", copy: "Help customers around your location discover what you sell.", icon: MapPin },
+  { title: "Your own store", copy: "Build a professional storefront inside the Qkat marketplace.", icon: Store },
+  { title: "Manage everything", copy: "Products, orders, inventory and customers in one dashboard.", icon: Boxes },
+  { title: "Grow your sales", copy: "Turn searches into real customer orders.", icon: BarChart3 },
+];
+
+export const steps = [
+  ["01", "Create your store", "Register your business and tell customers who you are."],
+  ["02", "Add your products", "Upload products, prices, images, variants and stock."],
+  ["03", "Get discovered", "Customers searching Qkat can discover your store and products."],
+  ["04", "Receive orders", "Manage purchases, payments and customers from your dashboard."],
+];
+
+export const products = [
+  { name: "iPhone 15 128GB", price: "KSh 125,000", store: "Apple Official Store", badge: "Official Store", stock: 12 },
+  { name: "Samsung Galaxy S24", price: "KSh 110,000", store: "Samsung Official Store", badge: "Official Store", stock: 8 },
+  { name: "Tecno Camon 30", price: "KSh 26,500", store: "Nairobi Phone Hub", badge: "Trusted Store", stock: 4 },
+];
+
+export const sellerTypes = [
+  ["Small Businesses", "Take your physical shop online.", Store],
+  ["Online Sellers", "Give your products a marketplace storefront.", ShoppingBag],
+  ["Brands", "Build an official branded presence on Qkat.", ShieldCheck],
+  ["Distributors", "Reach more customers and businesses.", Truck],
+  ["Multi-Branch Stores", "Manage availability across locations.", Building2],
+  ["Retailers", "Bring your physical catalogue online.", PackageSearch],
+] as const;
+
+export const categories = ["Phones & Tablets", "Electronics", "Computing", "Fashion", "Beauty", "Groceries", "Home & Living", "Furniture", "Automotive", "Baby & Kids", "Sports", "Health", "Office Supplies", "Hardware", "Other"];
+
+export const featureGroups = [
+  { title: "Catalogue", copy: "Add products, categories, prices, variants, images, SKUs and brands.", icon: PackageSearch },
+  { title: "Orders", copy: "Keep new, processing, pickup, shipped and delivered orders together.", icon: ShoppingBag },
+  { title: "Inventory", copy: "See stock levels, availability and products that need attention.", icon: Boxes },
+  { title: "Customers", copy: "Build useful customer context around every order.", icon: Users },
+  { title: "Payments", copy: "Track M-Pesa, card and other supported customer transactions.", icon: CreditCard },
+  { title: "Discovery", copy: "Appear in relevant searches for products, stores, brands and categories.", icon: Search },
+];
+
+export const pricing = [
+  { name: "Starter", description: "For small sellers testing Qkat.", features: ["Storefront", "Product listings", "Orders", "Basic inventory", "Customer management"], cta: "Start Selling", featured: false },
+  { name: "Professional", description: "For growing product businesses.", features: ["Everything in Starter", "Advanced inventory", "Analytics", "More staff access", "Marketing tools", "Priority support"], cta: "Join Early Access", featured: true },
+  { name: "Enterprise", description: "For established brands and multi-location businesses.", features: ["Multiple locations", "Advanced management", "Team access", "Advanced reporting", "Enterprise support", "Custom integrations"], cta: "Contact Qkat", featured: false },
+];
+
+export const faqs = [
+  ["What is Qkat?", "Qkat is a marketplace that helps customers discover products and services. This website helps product sellers join the marketplace."],
+  ["Who can sell products on Qkat?", "Legitimate retailers, brands, distributors, manufacturers, online sellers and physical stores selling products can request access."],
+  ["Do I need a physical shop?", "No. Online-only businesses can join, while physical stores can use their location to help nearby customers discover them."],
+  ["Does my business get its own Qkat Store?", "Yes. Every seller gets a dedicated storefront where customers can browse products, learn about the business and see available trust signals."],
+  ["Can customers search for my business and products?", "Yes. Qkat search is designed around products, stores, brands and categories, helping customers find sellers they may not already know."],
+  ["How does location work?", "Location helps customers discover relevant nearby products, stores, delivery areas, pickup options and local stock."],
+  ["Can customers click my store name from a product?", "Yes. Seller identity stays visible with the product, and the business name links to its complete Qkat Store."],
+  ["Can I manage inventory and branches?", "Qkat provides inventory tools, while capabilities for multiple stock locations can expand as the platform develops."],
+  ["How do delivery and payments work?", "Sellers can define supported pickup and delivery options and track supported customer payment transactions in the business dashboard."],
+  ["How do seller verification badges work?", "Badges are awarded based on Qkat eligibility and verification requirements. They are not automatic."],
+  ["Can I sell both products and services?", "Yes. Product selling is supported here, while Qkat provides dedicated tools for service businesses through grow.qkat.app."],
+] as const;
