@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep Qkat seller marketing content in shared data and UI modules so all public routes remain consistent; this prevents repeated pricing, FAQ, and navigation copy from drifting.
