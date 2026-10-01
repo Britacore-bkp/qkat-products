@@ -1,24 +1,16 @@
-# Cozy Connections
-
-here is the logo
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/c958b2e5-3cc9-4380-935e-517a8f519628).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+# Qkat Product Sellers
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+You need Node.js and npm. Install dependencies and start the development server:
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+npm install
 npm run dev
 ```
+
+## Deploy to Vercel
+
+Import this repository into Vercel. The project uses TanStack Start with Nitro,
+and `vercel.json` selects the TanStack Start framework preset. Vercel detects
+the build and output settings automatically.

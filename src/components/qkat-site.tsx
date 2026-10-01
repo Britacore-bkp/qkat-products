@@ -1,14 +1,13 @@
 import { Link } from "@tanstack/react-router";
 import { useState, type FormEvent, type ReactNode } from "react";
 import { ArrowRight, BarChart3, Check, ChevronRight, CircleAlert, Clock3, CreditCard, Facebook, Instagram, MapPin, Menu, Package, Search, ShoppingBag, Star, Store, Truck, X } from "lucide-react";
-import logo from "@/assets/qkat-logo.png.asset.json";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { benefits, categories, faqs, featureGroups, navigation, pricing, products, sellerTypes, steps } from "@/lib/qkat-data";
 
 export function Logo({ inverse = false }: { inverse?: boolean }) {
-  return <Link to="/" aria-label="Qkat products home" className={`flex items-center gap-2.5 ${inverse ? "brightness-0 invert" : ""}`}><img src={logo.url} alt="Qkat" className="h-9 w-11 object-contain"/><span className="font-display text-2xl font-black text-secondary">qkat<span className="text-primary">.</span></span></Link>;
+  return <Link to="/" aria-label="Qkat products home" className={`flex items-center gap-2.5 ${inverse ? "brightness-0 invert" : ""}`}><img src="/qkat-logo.png" alt="Qkat" className="h-9 w-9 object-contain"/><span className="font-display text-2xl font-black text-secondary">qkat<span className="text-primary">.</span></span></Link>;
 }
 
 export function Navbar() {
