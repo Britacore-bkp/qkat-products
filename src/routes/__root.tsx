@@ -10,6 +10,7 @@ import {
 import { type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import { qkatBrand } from "@/lib/qkat-brand";
 
 function NotFoundComponent() {
   return (
@@ -72,11 +73,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Qkat for Product Sellers" },
-      { name: "description", content: "Open your store on Qkat and sell to customers across Kenya." },
+      { title: qkatBrand.title },
+      { name: "description", content: qkatBrand.description },
       { name: "author", content: "Qkat" },
+      { property: "og:site_name", content: qkatBrand.title },
+      { property: "og:title", content: qkatBrand.title },
+      { property: "og:description", content: qkatBrand.description },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:card", content: "summary" },
+      { name: "twitter:title", content: qkatBrand.title },
+      { name: "twitter:description", content: qkatBrand.description },
     ],
     links: [
       {
@@ -86,7 +92,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" },
-      { rel: "icon", href: "/favicon.png", type: "image/png" },
+      { rel: "icon", href: qkatBrand.favicon, type: "image/png", sizes: "234x234" },
+      { rel: "apple-touch-icon", href: qkatBrand.favicon },
     ],
   }),
   shellComponent: RootShell,

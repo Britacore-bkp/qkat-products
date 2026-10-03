@@ -1,4 +1,5 @@
 import { BarChart3, Boxes, Building2, CreditCard, MapPin, PackageSearch, Search, ShieldCheck, ShoppingBag, Store, Truck, Users } from "lucide-react";
+import { qkatBrand } from "@/lib/qkat-brand";
 
 export const navigation = [
   { label: "Sell on Qkat", to: "/sell" },
@@ -17,7 +18,7 @@ export const benefits = [
 ];
 
 export const steps = [
-  ["01", "Create your store", "Register your business and tell customers who you are."],
+  ["01", "Apply and get verified", "Register your business and complete Qkat’s verification before your store goes live."],
   ["02", "Add your products", "Upload products, prices, images, variants and stock."],
   ["03", "Get discovered", "Customers searching Qkat can discover your store and products."],
   ["04", "Receive orders", "Manage purchases, payments and customers from your dashboard."],
@@ -56,15 +57,16 @@ export const pricing = [
 ];
 
 export const faqs = [
-  ["What is Qkat?", "Qkat is a marketplace that helps customers discover products and services. This website helps product sellers join the marketplace."],
-  ["Who can sell products on Qkat?", "Legitimate retailers, brands, distributors, manufacturers, online sellers and physical stores selling products can request access."],
-  ["Do I need a physical shop?", "No. Online-only businesses can join, while physical stores can use their location to help nearby customers discover them."],
-  ["Does my business get its own Qkat Store?", "Yes. Every seller gets a dedicated storefront where customers can browse products, learn about the business and see available trust signals."],
+  ["What is Qkat?", qkatBrand.description],
+  ["Who can sell products on Qkat?", "Retailers, brands, distributors, manufacturers, online sellers and physical stores can apply. Only businesses that complete Qkat’s verification can sell on the marketplace."],
+  ["Do I need a physical shop?", "No. Online-only businesses can apply and must complete the same verification. Physical stores can also use their location to help nearby customers discover them."],
+  ["Does my business get its own Qkat Store?", "Yes. Approved, verified sellers get a dedicated storefront where customers can browse products, learn about the business and see its verification status."],
   ["Can customers search for my business and products?", "Yes. Qkat search is designed around products, stores, brands and categories, helping customers find sellers they may not already know."],
   ["How does location work?", "Location helps customers discover relevant nearby products, stores, delivery areas, pickup options and local stock."],
   ["Can customers click my store name from a product?", "Yes. Seller identity stays visible with the product, and the business name links to its complete Qkat Store."],
   ["Can I manage inventory and branches?", "Qkat provides inventory tools, while capabilities for multiple stock locations can expand as the platform develops."],
   ["How do delivery and payments work?", "Sellers can define supported pickup and delivery options and track supported customer payment transactions in the business dashboard."],
-  ["How do seller verification badges work?", "Badges are awarded based on Qkat eligibility and verification requirements. They are not automatic."],
+  ["Are all providers verified?", qkatBrand.verification.copy],
+  ["How do seller verification badges work?", "Verification is required before a business can sell on Qkat. Additional badges, such as Official Store, depend on Qkat eligibility requirements and are not automatic."],
   ["Can I sell both products and services?", "Yes. Product selling is supported here, while Qkat provides dedicated tools for service businesses through grow.qkat.app."],
 ] as const;
