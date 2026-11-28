@@ -25,9 +25,9 @@ export const steps = [
 ];
 
 export const products = [
-  { name: "iPhone 15 128GB", price: "KSh 125,000", store: "Example Electronics Shop", badge: "Illustrative listing", stock: 12 },
-  { name: "Samsung Galaxy S24", price: "KSh 110,000", store: "Example Mobile Shop", badge: "Illustrative listing", stock: 8 },
-  { name: "Tecno Camon 30", price: "KSh 26,500", store: "Example Phone Shop", badge: "Illustrative listing", stock: 4 },
+  { name: "iPhone 15 128GB", price: "Example price: KSh 125,000", store: "Example Electronics Shop", badge: "Illustrative listing", stock: 12, image: "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-1.jpg" },
+  { name: "iPhone 15 Pro", price: "Illustrative listing", store: "Example Electronics Shop", badge: "Demo product", stock: 8, image: "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-pro-1.jpg" },
+  { name: "iPhone 15 Plus", price: "Illustrative listing", store: "Example Electronics Shop", badge: "Demo product", stock: 4, image: "https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-plus-1.jpg" },
 ];
 
 export const sellerTypes = [
@@ -51,9 +51,71 @@ export const featureGroups = [
 ];
 
 export const pricing = [
-  { name: "Starter", description: "For small sellers testing Qkat.", features: ["Storefront", "Product listings", "Orders", "Basic inventory", "Customer management"], cta: "Start Selling", featured: false },
-  { name: "Professional", description: "For growing product businesses.", features: ["Everything in Starter", "Advanced inventory", "Analytics", "More staff access", "Marketing tools", "Priority support"], cta: "Join Early Access", featured: true },
-  { name: "Enterprise", description: "For established brands and multi-location businesses.", features: ["Multiple locations", "Advanced management", "Team access", "Advanced reporting", "Enterprise support", "Custom integrations"], cta: "Contact Qkat", featured: false },
+  {
+    "name": "Free",
+    "monthly": "0",
+    "annual": "0",
+    "description": "Get your business discovered.",
+    "features": [
+      "Dedicated storefront",
+      "Product and service listings",
+      "Direct customer enquiries",
+      "Standard marketplace commission to be confirmed"
+    ],
+    "cta": "Get started",
+    "featured": false
+  },
+  {
+    "name": "Connect",
+    "monthly": "299",
+    "annual": "2,990",
+    "description": "For businesses building customer connections.",
+    "features": [
+      "Everything in Free",
+      "Customer connection tools",
+      "Standard marketplace commission to be confirmed"
+    ],
+    "cta": "Join early access",
+    "featured": false
+  },
+  {
+    "name": "Pro",
+    "monthly": "999",
+    "annual": "9,990",
+    "description": "For growing businesses.",
+    "features": [
+      "KES 200,000 commission-free GMV, then 2%",
+      "AI tools",
+      "Self-managed Meta billing"
+    ],
+    "cta": "Join early access",
+    "featured": true
+  },
+  {
+    "name": "Growth",
+    "monthly": "2,499",
+    "annual": "24,990",
+    "description": "For businesses ready to scale.",
+    "features": [
+      "KES 500,000 commission-free GMV, then 1%",
+      "AI allowance",
+      "Qkat-managed Meta billing"
+    ],
+    "cta": "Join early access",
+    "featured": false
+  },
+  {
+    "name": "Enterprise",
+    "monthly": null,
+    "annual": null,
+    "description": "For established businesses with custom needs.",
+    "features": [
+      "Negotiated pricing and commission terms",
+      "Tailored business requirements"
+    ],
+    "cta": "Contact Qkat",
+    "featured": false
+  }
 ];
 
 export const faqs = [
