@@ -3,11 +3,11 @@ export const qkatBrand = {
   tagline: "Kenya’s Super Marketplace",
   title: "Qkat | Kenya’s Super Marketplace",
   description:
-    "Qkat is Kenya’s Super Marketplace for verified product sellers and service providers. Discover verified businesses near you, or apply to join and grow your business.",
+    "Qkat is a marketplace for products and services, currently available in Nairobi. Discover local businesses and check their verification status, or register your business.",
   verification: {
-    headline: "Verified providers only",
-    copy: "Qkat features verified product sellers and service providers. Businesses must complete Qkat’s verification before they can sell or offer services on the marketplace.",
-    application: "Applications are reviewed. Your business must complete Qkat’s verification before it can sell on the marketplace.",
+    headline: "Business verification available",
+    copy: "Not all listed businesses are verified. A verified badge indicates a business has completed Qkat’s verification process.",
+    application: "Register your business and complete verification to earn a verified badge.",
   },
   logo: "/qkat-logo.png?v=2",
   favicon: "/favicon.png?v=2",
