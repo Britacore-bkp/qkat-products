@@ -18,16 +18,16 @@ export const benefits = [
 ];
 
 export const steps = [
-  ["01", "Apply and get verified", "Register your business and complete Qkat’s verification before your store goes live."],
+  ["01", "Register your business", "Register your business and complete verification to earn a verified badge."],
   ["02", "Add your products", "Upload products, prices, images, variants and stock."],
   ["03", "Get discovered", "Customers searching Qkat can discover your store and products."],
-  ["04", "Receive orders", "Manage purchases, payments and customers from your dashboard."],
+  ["04", "Receive enquiries", "Connect directly with customers during early access. Marketplace checkout and payments are planned."],
 ];
 
 export const products = [
-  { name: "iPhone 15 128GB", price: "KSh 125,000", store: "Apple Official Store", badge: "Official Store", stock: 12 },
-  { name: "Samsung Galaxy S24", price: "KSh 110,000", store: "Samsung Official Store", badge: "Official Store", stock: 8 },
-  { name: "Tecno Camon 30", price: "KSh 26,500", store: "Nairobi Phone Hub", badge: "Trusted Store", stock: 4 },
+  { name: "iPhone 15 128GB", price: "KSh 125,000", store: "Example Electronics Shop", badge: "Illustrative listing", stock: 12 },
+  { name: "Samsung Galaxy S24", price: "KSh 110,000", store: "Example Mobile Shop", badge: "Illustrative listing", stock: 8 },
+  { name: "Tecno Camon 30", price: "KSh 26,500", store: "Example Phone Shop", badge: "Illustrative listing", stock: 4 },
 ];
 
 export const sellerTypes = [
@@ -58,15 +58,15 @@ export const pricing = [
 
 export const faqs = [
   ["What is Qkat?", qkatBrand.description],
-  ["Who can sell products on Qkat?", "Retailers, brands, distributors, manufacturers, online sellers and physical stores can apply. Only businesses that complete Qkat’s verification can sell on the marketplace."],
-  ["Do I need a physical shop?", "No. Online-only businesses can apply and must complete the same verification. Physical stores can also use their location to help nearby customers discover them."],
-  ["Does my business get its own Qkat Store?", "Yes. Approved, verified sellers get a dedicated storefront where customers can browse products, learn about the business and see its verification status."],
+  ["Who can sell products on Qkat?", "Retailers, brands, distributors, manufacturers, online sellers and physical stores can apply. Verification is available; not every listed business is verified."],
+  ["Do I need a physical shop?", "No. Online-only businesses can apply and can complete business verification. Physical stores can also use their location to help nearby customers discover them."],
+  ["Does my business get its own Qkat Store?", "Yes. Published sellers get a dedicated storefront where customers can browse products, learn about the business and see its verification status."],
   ["Can customers search for my business and products?", "Yes. Qkat search is designed around products, stores, brands and categories, helping customers find sellers they may not already know."],
   ["How does location work?", "Location helps customers discover relevant nearby products, stores, delivery areas, pickup options and local stock."],
   ["Can customers click my store name from a product?", "Yes. Seller identity stays visible with the product, and the business name links to its complete Qkat Store."],
   ["Can I manage inventory and branches?", "Qkat provides inventory tools, while capabilities for multiple stock locations can expand as the platform develops."],
   ["How do delivery and payments work?", "Sellers can define supported pickup and delivery options and track supported customer payment transactions in the business dashboard."],
   ["Are all providers verified?", qkatBrand.verification.copy],
-  ["How do seller verification badges work?", "Verification is required before a business can sell on Qkat. Additional badges, such as Official Store, depend on Qkat eligibility requirements and are not automatic."],
+  ["How do seller verification badges work?", "A verified badge indicates completed business verification. Additional badges, such as Official Store, depend on Qkat eligibility requirements and are not automatic."],
   ["Can I sell both products and services?", "Yes. Product selling is supported here, while Qkat provides dedicated tools for service businesses through grow.qkat.app."],
 ] as const;
