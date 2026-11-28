@@ -6,9 +6,7 @@ import { Button } from "@/components/ui/button";
 import { qkatBrand } from "@/lib/qkat-brand";
 import { benefits, categories, faqs, featureGroups, navigation, pricing, products, sellerTypes, steps } from "@/lib/qkat-data";
 
-export function Logo({ inverse = false }: { inverse?: boolean }) {
-  return <Link to="/" aria-label="Qkat products home" className="inline-flex shrink-0 items-center gap-2.5"><img src={qkatBrand.logo} alt="" width={234} height={234} className="size-11 object-contain"/><span className={`font-serif text-3xl font-bold tracking-tight ${inverse ? "text-secondary-foreground" : "text-secondary"}`}>{qkatBrand.name}</span></Link>;
-}
+export function Logo() { return <Link to="/" aria-label="Qkat products home" className="inline-flex shrink-0 items-center"><img src="/qkat-wordmark-header.svg" alt="Qkat" width={1112} height={440} className="h-10 w-auto max-w-[108px] object-contain sm:h-11 sm:max-w-[124px]"/></Link>; }
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
